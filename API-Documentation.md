@@ -1,7 +1,7 @@
 # This is a layout of the API routes which will be used for CRUD functionality with the database.
 
 ## Users
-`GET /api/user/:id` -- Returns user data
+#`GET /api/user/:id` -- Returns user data
 `GET /api/user/:id/friends` -- Returns a users friends
 `POST /api/users/login` -- Login user with provided credentials
   * Body: user login data
