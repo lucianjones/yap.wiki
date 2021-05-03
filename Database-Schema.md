@@ -1,0 +1,63 @@
+![yap_db](https://user-images.githubusercontent.com/63375283/116931579-276fa280-ac2f-11eb-8c94-448cea5c5981.png)
+
+#Users
+
+|Name             |Type          |Details  |
+|-----------------|--------------|---------|
+|id               |integer       |PK       |
+|user_name        |varchar(50)   |         |
+|email            |varchar(100)  |         |
+|hashed_password  |varchar(50)   |         |
+|pic_url          |varchar(150)  |NULL     |
+|first_name       |varchar(50)   |NULL     |
+|last_name        |varchar(50)   |NULL     |
+
+#Servers
+
+|Name         |Type         |Details  |
+|-------------|-------------|---------|
+|id           |integer      |PK       |
+|user_id      |integer      |FK       |
+|server_name  |varchar(50)  |         |
+|public       |boolean      |         |
+
+#Channels
+
+|Name          |Type         |Details  |
+|--------------|-------------|---------|
+|id            |integer      |PK       |
+|server_id     |integer      |FK       |
+|user_id       |integer      |FK       |
+|channel_name  |varchar(50)  |         |
+|public        |boolean      |         |
+
+#Messages
+
+|Name        |Type           |Details  |
+|------------|---------------|---------|
+|id          |integer        |PK       |
+|user_id     |integer        |FK       |
+|server_id   |integer        |FK       |
+|channel_id  |integer        |FK       |
+|body        |varchar(1000)  |         |
+|image_url   |varchar(100)   |NULL     |
+|created_at  |timestamp      |         |
+|updated_at  |timestamp      |         |
+
+#Friends
+
+|Name       |Type     |Details  |
+|-----------|---------|---------|
+|id         |integer  |PK       |
+|user_id_1  |integer  |FK       |
+|user_id_2  |integer  |FK       |
+
+#Private Messages
+
+|Name       |Type           |Details  |
+|-----------|---------------|---------|
+|id         |integer        |PK       |
+|user_id_1  |integer        |FK       |
+|user_id_2  |integer        |FK       |
+|body       |varchar(1000)  |         |
+|image_url  |varchar(100)   |NULL     |
