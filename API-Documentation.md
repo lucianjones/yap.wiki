@@ -2,17 +2,17 @@
 
 ## Users
 #### `GET /api/user/:id` -- Returns user data
-`GET /api/user/:id/friends` -- Returns a users friends
-`POST /api/users/login` -- Login user with provided credentials
+#### `GET /api/user/:id/friends` -- Returns a users friends
+#### `POST /api/users/login` -- Login user with provided credentials
   * Body: user login data
-`POST /api/users/signup` -- Generates a new user object and creates a new session
+#### `POST /api/users/signup` -- Generates a new user object and creates a new session
   * Body: initial user data
-`POST /api/user/:id/friends` -- Add friends
+#### `POST /api/user/:id/friends` -- Add friends
   * Body: friend user object
-`PUT /api/users/:id` -- Edit user data
+#### `PUT /api/users/:id` -- Edit user data
   * Body: updated data
-`DELETE /api/users/logout` -- Logout user and delete session
-`DELETE /api/users/:id/friends/:id` -- Remove a friend
+#### `DELETE /api/users/logout` -- Logout user and delete session
+#### `DELETE /api/users/:id/friends/:id` -- Remove a friend
 
 ## Servers
 `GET /api/server/:id` -- Used to get the main server page (general channel)
