@@ -35,8 +35,8 @@
 - Other members in the channel can receive messages in real time
 - Users can update and delete messages
 
-#[BONUS]
-
+# [BONUS]
+ 
 ## Image Support
 - Live chat can handle sending images
 - Images uploaded to AWS S3
