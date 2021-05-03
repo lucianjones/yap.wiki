@@ -5,7 +5,7 @@
 - Users will have the ability to log in / out
 - Demo user
 - Authenticated / Authorized routes which only specific users may visit
-- User avatars (Bonus: full user profile)
+- User profile pic (Bonus: full user profile)
 
 # Servers
 - Users may create a server for their group
