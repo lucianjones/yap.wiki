@@ -1,6 +1,6 @@
 ![yap_db](https://user-images.githubusercontent.com/63375283/116934180-9c90a700-ac32-11eb-944b-173fec08a118.png)
 
-#Users
+# Users
 
 |Name             |Type          |Details  |
 |-----------------|--------------|---------|
@@ -12,7 +12,7 @@
 |first_name       |varchar(50)   |NULL     |
 |last_name        |varchar(50)   |NULL     |
 
-#Servers
+# Servers
 
 |Name         |Type         |Details  |
 |-------------|-------------|---------|
@@ -21,7 +21,7 @@
 |server_name  |varchar(50)  |         |
 |public       |boolean      |         |
 
-#Channels
+# Channels
 
 |Name          |Type         |Details  |
 |--------------|-------------|---------|
@@ -31,7 +31,7 @@
 |channel_name  |varchar(50)  |         |
 |public        |boolean      |         |
 
-#Messages
+# Messages
 
 |Name        |Type           |Details  |
 |------------|---------------|---------|
@@ -44,7 +44,7 @@
 |created_at  |timestamp      |         |
 |updated_at  |timestamp      |         |
 
-#Friends
+# Friends
 
 |Name       |Type     |Details  |
 |-----------|---------|---------|
@@ -52,7 +52,7 @@
 |user_id_1  |integer  |FK       |
 |user_id_2  |integer  |FK       |
 
-#Private Messages
+# Private Messages
 
 |Name       |Type           |Details  |
 |-----------|---------------|---------|
