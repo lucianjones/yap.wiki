@@ -28,16 +28,19 @@
 - Channels may be public to all in server, or private
 - Each server will start with a general channel, the server admin can add more channels
 - Users can update and delete channels
+- Users can send messages to the channel
 
 # Live Chat
 - Chat updates in real time when user sends a message
 - Other members in the channel can receive messages in real time
 - Users can update and delete messages
 
-# Image Support
+#[BONUS]
+
+## Image Support
 - Live chat can handle sending images
 - Images uploaded to AWS S3
 
-# Friends 
+## Friends 
 - Users may friend each other
 - Friends can send each other private messages, outside of servers and channels
