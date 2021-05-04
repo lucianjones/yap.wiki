@@ -2,16 +2,16 @@
 
 ## Users
 ##### `GET /api/users/:id` -- Returns user data
-##### `GET /api/users/:id/friends` -- Returns a users friends
 ##### `POST /api/users/login` -- Login user with provided credentials
   * Body: user login data
 ##### `POST /api/users/signup` -- Generates a new user object and creates a new session
   * Body: initial user data
-##### `POST /api/users/:id/friends` -- Add friends
-  * Body: friend user object
+##### `DELETE /api/users/logout` -- Logout user and delete session
 ##### `PUT /api/users/:id` -- Edit user data
   * Body: updated data
-##### `DELETE /api/users/logout` -- Logout user and delete session
+##### `GET /api/users/:id/friends` -- Returns a users friends
+##### `POST /api/users/:id/friends` -- Add friends
+  * Body: friend user object
 ##### `DELETE /api/users/:id/friends/:fid` -- Remove a friend
 
 ## Servers
