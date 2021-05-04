@@ -45,7 +45,7 @@
 |created_at  |timestamp      |         |
 |updated_at  |timestamp      |         |
 
-# Friends
+# Friends (Join table)
 
 |Name       |Type     |Details  |
 |-----------|---------|---------|
@@ -55,12 +55,15 @@
 
 # Private Messages
 
-|Name       |Type           |Details  |
-|-----------|---------------|---------|
-|id         |integer        |PK       |
-|user_id    |integer        |FK       |
-|body       |varchar(1000)  |         |
-|image_url  |varchar(100)   |NULL     |
+|Name        |Type           |Details  |
+|------------|---------------|---------|
+|id          |integer        |PK       |
+|user_id     |integer        |FK       |
+|body        |varchar(1000)  |         |
+|image_url   |varchar(100)   |NULL     |
+|created_at  |timestamp      |         |
+|updated_at  |timestamp      |         |
+
 
 # Recipient
 
