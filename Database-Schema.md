@@ -58,7 +58,14 @@
 |Name       |Type           |Details  |
 |-----------|---------------|---------|
 |id         |integer        |PK       |
-|user_id_1  |integer        |FK       |
-|user_id_2  |integer        |FK       |
+|user_id    |integer        |FK       |
 |body       |varchar(1000)  |         |
 |image_url  |varchar(100)   |NULL     |
+
+# Recipient
+
+|Name                |Type           |Details  |
+|--------------------|---------------|---------|
+|id                  |integer        |PK       |
+|user_id             |integer        |FK       |
+|private_message_id  |integer        |FK       |
