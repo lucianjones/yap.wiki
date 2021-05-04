@@ -1,4 +1,5 @@
-![yap_db](https://user-images.githubusercontent.com/63375283/116934180-9c90a700-ac32-11eb-944b-173fec08a118.png)
+![schema](https://user-images.githubusercontent.com/63375283/116959669-3e80b580-ac6c-11eb-9250-0e34dceeea61.png)
+
 
 # Users
 
