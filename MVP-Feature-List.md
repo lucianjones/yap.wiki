@@ -27,7 +27,6 @@
 - Servers consist of channels, which are live chat rooms
 - Channels may be public to all in server, or private
 - Each server will start with a general channel, the server admin can add more channels
-- Users can update and delete channels
 - Users can send messages to the channel
 
 # Live Chat
